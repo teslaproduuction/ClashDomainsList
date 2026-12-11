@@ -126,6 +126,8 @@ payload:
   - '+.jules.google.com'
   - '+.labs.google'
   - '+.makersuite.google.com'
+  - '+.notebook.google'
+  - '+.notebook.google.com'
   - '+.notebooklm-pa.googleapis.com'
   - '+.notebooklm.google'
   - '+.notebooklm.google.com'
