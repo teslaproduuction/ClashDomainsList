@@ -53,7 +53,6 @@ payload:
   - '+.universe.openai.com'
   - '+.webrtc.chatgpt.com'
   - 'browser-intake-datadoghq.com'
-  - 'o33249.ingest.sentry.io'
   - 'www.chatgpt.com'
   - 'www.openai.com'
 
@@ -140,8 +139,6 @@ payload:
   - '+.webchannel-alkalimakersuite-pa.clients6.google.com'
 
   # Other AI Services
-  - '+.canva-apps.com'
-  - '+.canva.com'
   - '+.cerebras.ai'
   - '+.chat.com'
   - '+.chutes.ai'
@@ -210,6 +207,3 @@ payload:
   - '+.host.livekit.cloud'
   - '+.turn.livekit.cloud'
   - '+.workos.com'
-  - 'downloads.intercomcdn.com'
-  - 'js.intercomcdn.com'
-  - 'static.intercomassets.com'
