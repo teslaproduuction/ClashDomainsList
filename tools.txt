@@ -1,6 +1,5 @@
 payload:
   - '+.000-255.sentry.io'
-  - '+.webflow.io'
   - '+.0011.sentry.io'
   - '+.010-011.sentry.io'
   - '+.013114.sentry.io'
@@ -1522,6 +1521,7 @@ payload:
   - '+.we.grid.make.com'
   - '+.we.make.com'
   - '+.web-utils.make.com'
+  - '+.webflow.io'
   - '+.webhook-inc.testa.getsentry.net'
   - '+.webhooks.naukri.com'
   - '+.webtracker.naukri.com'
