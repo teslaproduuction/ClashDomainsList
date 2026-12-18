@@ -231,7 +231,6 @@ payload:
   - '+.ws.deezer.com'
   - '+.ws.musicbrainz.org'
   - '+.zen.deezer.com'
-  - 'sylvan.apple.com'
   - 'www.deezer.com'
   - 'www.dzcdn.net'
   - 'www.musicbrainz.org'
